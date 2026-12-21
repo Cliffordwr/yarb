@@ -1,99 +1,92 @@
-# 每日安全资讯（2026-12-20）
+# 每日安全资讯（2026-12-21）
 
 - Recent Commits to cve:main
-  - [Update Sat Dec 19 16:13:51 UTC 2026](https://github.com/trickest/cve/commit/84b2dcd2661020bdc82885fd88742bcaa4eedfcc)
+  - [Update Sun Dec 20 16:13:40 UTC 2026](https://github.com/trickest/cve/commit/ede3b52c0b9b31cdbba3e5fe32219c0f7cfde605)
 - 博客
-  - [云开大山山系](https://dyrnq.com/%e4%ba%91%e5%bc%80%e5%a4%a7%e5%b1%b1%e5%b1%b1%e7%b3%bb/)
+  - [川东平行岭谷](https://dyrnq.com/%e5%b7%9d%e4%b8%9c%e5%b9%b3%e8%a1%8c%e5%b2%ad%e8%b0%b7/)
+  - [Differential Testing](https://dyrnq.com/differential-testing/)
+- Blog on STAR Labs
+  - [Keep Calm and 'CyberArmor' On: the Key's in the Door](https://starlabs.sg/blog/2026/12-keep-calm-and-cyberarmor-on-the-keys-in-the-door/)
 - Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!
-  - [ecapture v2.12.2](https://kitploit.com/en/posts/ecapture-ca13841c6cec1183)
-  - [OhMyHack](https://kitploit.com/en/tools/github/security-life-org/ohmyhack)
-  - [UMBERA](https://kitploit.com/en/tools/github/umberaapp/umbera)
-  - [gods-eye-view — Updated!](https://kitploit.com/en/posts/gods-eye-view-09d73b735680721d)
-  - [dbeaver — Updated!](https://kitploit.com/en/posts/dbeaver-bc4389d1561cbdb7)
-  - [MuseAi-Guard](https://kitploit.com/en/tools/gitlab/git-fed/museai-guard)
-  - [fleet fleet-v5.0.1](https://kitploit.com/en/posts/fleet-ca64d10abd0b7006)
-  - [MISP v3.0.1](https://kitploit.com/en/posts/misp-67c9ffb7208a78ca)
-  - [yakit v1.4.9-1219](https://kitploit.com/en/posts/yakit-9ba2398019986069)
-  - [ExpertRecon](https://kitploit.com/en/tools/github/masriyan/expertrecon)
-- CCC Event Blog
-  - [40C3: Congress Everywhere](https://events.ccc.de/2026/12/19/40c3-everywhere/)
-- 安全圈
-  - [【安全圈】五款假Meta应用混入App Store：2FA失守，Facebook账号被劫持](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080405&idx=3&sn=b66aa0d623a76b68d34f9cbf7cfdadab)
-  - [【安全圈】假HR约你面试写代码：1Password与币安中招](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080405&idx=2&sn=f28f3e68d89c06b3b1cce8b3dae68fff)
-  - [【安全圈】Win10杀毒引擎自己先崩：老电脑一度近乎裸奔](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080405&idx=1&sn=355a167a0399269f48cd10ce4a45438a)
+  - [system_prompts_leaks — Updated!](https://kitploit.com/en/posts/system_prompts_leaks-fba68ba2a1a1cb63)
+  - [CyberArmor](https://kitploit.com/en/tools/github/vexorawebservices/cyberarmor)
+  - [NcStatusCheck](https://kitploit.com/en/tools/gitlab/ezeo/ncstatuscheck)
+  - [gingersnap](https://kitploit.com/en/tools/github/frankheat/gingersnap)
+  - [skyvern v1.0.59](https://kitploit.com/en/posts/skyvern-988c58aec68345df)
+  - [awesome-osint — Updated!](https://kitploit.com/en/posts/awesome-osint-811c21bd4126c826)
+  - [unleashed-firmware unlshd-098](https://kitploit.com/en/posts/unleashed-firmware-996dc03604a8618a)
+  - [Win11Debloat — Updated!](https://kitploit.com/en/posts/win11debloat-a73dc425a48138e9)
+  - [chisel v1.13.1](https://kitploit.com/en/posts/chisel-12ab42e388a67b29)
+- Hexacorn
+  - [Solving practical problems with AI – Part 3 – Renaming photo files using the EXIF data: adding timestamp, country, city](https://www.hexacorn.com/blog/2026/12/20/solving-practical-problems-with-ai-part-3-renaming-photo-files-using-the-exif-data-adding-timestamp-country-city/)
 - Over Security
-  - [KNVB confirms data breach after two supplier incidents](https://ransomnews.com/knvb-sportlink-data-breach-2026/)
-  - [Osaki Electric flags risk to 86,565 Chubu customer records](https://ransomnews.com/osaki-electric-chubu-ransomware-2026/)
-  - [Fake Claude Desktop security update delivers Cobalt Strike through a signed Python sideloader](https://www.derp.ca/research/amthorpic-claude-cobalt-strike/)
-  - [Bot farm ran 330,000 ‘free iPhone’ scams from US home IPs](https://ransomnews.com/bot-farm-free-iphone-scam-screenshots-2026/)
-  - [TU Delft confirms theft of lab research data](https://ransomnews.com/tu-delft-research-data-theft-2026/)
-  - [Renfe confirms theft of customer data and password hashes](https://ransomnews.com/renfe-customer-data-theft-2026/)
-  - [Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
-  - [ISCP surgical training site faces weeks offline after cyberattack](https://ransomnews.com/iscp-surgical-training-cyberattack-2026/)
-  - [Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)
-  - [GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware](https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/)
-  - [Quest Diagnostics breach affects 2.45 million people](https://ransomnews.com/quest-diagnostics-patient-data-breach-2026/)
-  - [Transocean named in unverified Falcon ransomware claim](https://ransomnews.com/transocean-falcon-ransomware-claim-2026/)
-  - [MetaEncryptor lists Savills, SolidCAM and Beetmann](https://ransomnews.com/metaencryptor-savills-solidcam-beetmann-2026/)
-  - [AdvancedMD extends shutdown as security inquiry continues](https://ransomnews.com/advancedmd-security-outage-2026/)
-  - [Swedish police suspect ransomware at hunter register supplier](https://ransomnews.com/swedish-police-hunter-register-ransomware-2026/)
-  - [MyRepublic breach exposes customers’ ID numbers](https://ransomnews.com/myrepublic-customer-data-breach-2026/)
-  - [Whiting-Turner reports Rival breach affecting 8,087](https://ransomnews.com/whiting-turner-rival-data-breach-2026/)
-  - [alwaysdata confirms theft of customer credentials](https://ransomnews.com/alwaysdata-credential-theft-2026/)
-  - [Volkswagen logistics unit and Hilcorp face ransomware claims](https://ransomnews.com/bavacai-falcon-volkswagen-hilcorp-claims-2026/)
-  - [USPS data claim by The Cabal remains unverified](https://ransomnews.com/usps-the-cabal-data-claim-2026/)
-  - [Birkenstock warns of customer data theft at supplier](https://ransomnews.com/birkenstock-order-data-theft-2026/)
-  - [Coinbase drops AU10TIX after customer ID data breach](https://ransomnews.com/coinbase-au10tix-id-breach-2026/)
-  - [Stanley Black & Decker named in Redwire data claim](https://ransomnews.com/stanley-black-decker-redwire-claim-2026/)
-  - [Acronis Backup CVE-2026-152070 and CVE-2026-152079 join KEV](https://ransomnews.com/acronis-backup-cpanel-kev-2026/)
-  - [FreshBooks says security threat prompted shutdown](https://ransomnews.com/freshbooks-security-outage-2026/)
-  - [ServiceNow confirms attacks exploiting CVE-2026-138442](https://ransomnews.com/servicenow-cve-2026-138442-2026/)
-  - [Belgian finance ministry data theft affects about 600,000](https://ransomnews.com/belgian-finance-ministry-data-theft-2026/)
-  - [Tencent fixes WeChat zero-click flaws on Android](https://ransomnews.com/wechat-android-zero-click-spyware-2026/)
-  - [Rogue Admin Users in WordPress: How to Find, Remove & Prevent Malicious Accounts](https://blog.sucuri.net/2026/12/rogue-admin-users-in-wordpress-how-to-find-remove-prevent-malicious-accounts.html)
-- Dark Space Blogspot
-  - [Tutti I Prodotti Pokemon e Come Acquistarli A Prezzi Minori (Market Alternativi)](http://darkwhite666.blogspot.com/2026/12/tutti-i-prodotti-pokemon-e-come.html)
-- The Hacker News
-  - [Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html)
-  - [Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html)
-  - [Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html)
+  - [Senate approves FISA renewal, sending it to Trump](https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump)
+  - [Cyber czar nominee in jeopardy as lawmakers adjourn for the year](https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns)
+  - [Hacker sentenced for Russian-backed attacks on U.S. energy sector](https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/)
+  - [Gemini CLI test exposed an API key, researchers say](https://ransomnews.com/gemini-cli-api-key-exposure-2026/)
+  - [Nestlé - 1,048,287 breached accounts](https://haveibeenpwned.com/Breach/Nestle)
+  - [iPhone exploit kit on Lavazza sites also hits Vijay Sales](https://ransomnews.com/iphone-exploit-kit-vijay-sales-racetopprint-2026/)
+  - [Deep Java Library CVE-2026-155221 puts model loaders at risk](https://ransomnews.com/deep-java-library-cve-2026-155221-2026/)
+  - [Officeworks warns reviewers after Bazaarvoice breach](https://ransomnews.com/officeworks-bazaarvoice-breach-2026/)
+  - [Seoul National University confirms TEPS exam site breach](https://ransomnews.com/seoul-university-teps-breach-2026/)
+  - [Rolex confirms theft of customer names and email addresses](https://ransomnews.com/rolex-customer-data-breach-2026/)
+  - [Kyobo Book Centre breach exposes academic site passwords](https://ransomnews.com/kyobo-academic-site-breach-2026/)
+  - [Aldi Australia reports supplier system security incident](https://ransomnews.com/aldi-australia-security-incident-2026/)
+- IT Service Management News
+  - [VERA per IA](http://blog.cesaregallotti.it/2026/12/vera-per-ia.html)
+  - [Gli uomini possono fare tutto (dicembre 2026)](http://blog.cesaregallotti.it/2026/12/gli-uomini-possono-fare-tutto-dicembre.html)
+- Have I Been Pwned latest breaches
+  - [Nestlé - 1,048,287 breached accounts](https://haveibeenpwned.com/Breach/Nestle)
+- Shostack & Friends Blog
+  - [Why would someone do that?](https://shostack.org/blog/why-would-someone-do-that/)
+- 安全圈
+  - [【安全圈】微信零点击漏洞被利用！只发好友申请就能触发](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080434&idx=3&sn=c5f891b79efa583f2d98fbcf3ff055ff)
+  - [【安全圈】博客园被罚100万！170万篇软文投毒AI语料](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080434&idx=2&sn=d747a5326ad36b9029e2a5a36692eca2)
+  - [【安全圈】Linux内核爆提权漏洞！普通用户可直接拿到root](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080434&idx=1&sn=5e5360db1b5e3bb0da15458e1223d377)
 - KitPloit - PenTest Tools!
-  - [ecapture v2.12.2](https://kitploit.com/en/posts/ecapture-ca13841c6cec1183)
-  - [OhMyHack](https://kitploit.com/en/tools/github/security-life-org/ohmyhack)
-  - [UMBERA](https://kitploit.com/en/tools/github/umberaapp/umbera)
-  - [gods-eye-view — Updated!](https://kitploit.com/en/posts/gods-eye-view-09d73b735680721d)
-  - [dbeaver — Updated!](https://kitploit.com/en/posts/dbeaver-bc4389d1561cbdb7)
-  - [MuseAi-Guard](https://kitploit.com/en/tools/gitlab/git-fed/museai-guard)
-  - [fleet fleet-v5.0.1](https://kitploit.com/en/posts/fleet-ca64d10abd0b7006)
-  - [MISP v3.0.1](https://kitploit.com/en/posts/misp-67c9ffb7208a78ca)
-  - [yakit v1.4.9-1219](https://kitploit.com/en/posts/yakit-9ba2398019986069)
-  - [ExpertRecon](https://kitploit.com/en/tools/github/masriyan/expertrecon)
+  - [system_prompts_leaks — Updated!](https://kitploit.com/en/posts/system_prompts_leaks-fba68ba2a1a1cb63)
+  - [CyberArmor](https://kitploit.com/en/tools/github/vexorawebservices/cyberarmor)
+  - [NcStatusCheck](https://kitploit.com/en/tools/gitlab/ezeo/ncstatuscheck)
+  - [gingersnap](https://kitploit.com/en/tools/github/frankheat/gingersnap)
+  - [skyvern v1.0.59](https://kitploit.com/en/posts/skyvern-988c58aec68345df)
+  - [awesome-osint — Updated!](https://kitploit.com/en/posts/awesome-osint-811c21bd4126c826)
+  - [unleashed-firmware unlshd-098](https://kitploit.com/en/posts/unleashed-firmware-996dc03604a8618a)
+  - [Win11Debloat — Updated!](https://kitploit.com/en/posts/win11debloat-a73dc425a48138e9)
+  - [chisel v1.13.1](https://kitploit.com/en/posts/chisel-12ab42e388a67b29)
 - Security Affairs
-  - [Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure](https://securityaffairs.com/205977/cyber-crime/russian-hacker-sentenced-to-100-months-for-attacks-on-us-and-european-energy-infrastructure.html)
-  - [U.S. CISA adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog](https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
-  - [ARTEX, CyberStrikeAI and More: Tracking the Rise of Offensive AI Frameworks](https://securityaffairs.com/205921/ai/artex-cyberstrikeai-and-more-tracking-the-rise-of-offensive-ai-frameworks.html)
-- 黑鸟
-  - [FBI没拼完的碎纸，被大模型拼回近九成](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193034&idx=1&sn=d020205a3b707a6845cab8f09f01061f)
-- 看雪学苑
-  - [2026首届上海AI+网络安全前沿论坛成功举办！](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625501&idx=1&sn=4ec77a8ab986bf48262478bbd013b772)
+  - [SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 13](https://securityaffairs.com/206045/ai/security-affairs-ai-cybersecurity-newsletter-round-13.html)
+  - [SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 127](https://securityaffairs.com/206032/malware/security-affairs-malware-newsletter-round-127.html)
+  - [Security Affairs newsletter Round 609 by Pierluigi Paganini – INTERNATIONAL EDITION](https://securityaffairs.com/206013/security/security-affairs-newsletter-round-609-by-pierluigi-paganini-international-edition.html)
+  - [Bot Farm Used US Residential IPs to Run 330,000 Fake iPhone Giveaway Scams](https://securityaffairs.com/205992/cyber-crime/bot-farm-used-us-residential-ips-to-run-330000-fake-iphone-giveaway-scams.html)
+- 红日安全
+  - [OpenAI提议美国设AI联邦监管机构：最强模型升级前，得先过"安全检查点"](https://mp.weixin.qq.com/s?__biz=MzI4NjEyMDk0MA==&mid=2649852178&idx=1&sn=d8b8dbc19cc4d21d5d0f1a99c8a88d92)
+  - [七款AI黑客奉命入侵AWS，最投入的一个玩了104分钟NetHack](https://mp.weixin.qq.com/s?__biz=MzI4NjEyMDk0MA==&mid=2649852149&idx=1&sn=98843b50425a74935a2427d7a099bd21)
 - 天黑说嘿话
-  - [IIS2Bleed 在野利用：两款应急处置工具](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486541&idx=1&sn=9b84e1da2f201ae0e3f0babd4718f0d6)
+  - [Chicane：用诱饵拖慢 AI 自动化攻击](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486553&idx=1&sn=86103b9c214a5386ac42e014627616d6)
+- Adepts of 0xCC
+  - [Playing with patch diffing: achieving RCE from KB5002870 (SharePoint)](https://adepts.of0x.cc/SharePoint-RCE-KB50002870/)
+- 皮相
+  - [2027 年的网络安全 AI 鬼故事](https://mp.weixin.qq.com/s?__biz=MzI0NDA5MDYyNA==&mid=2648257395&idx=1&sn=51766f4df8a7bef8db67a7d74a0d883b)
+- 黑鸟
+  - [拒绝摄像头授权后画面照样送达：关于iOS权限绕过漏洞](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193076&idx=2&sn=a567fa9fa078dd682528229315925640)
+  - [欧洲秘密情报网络如何对俄军实施网络破坏](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193076&idx=1&sn=3bbf998ab4932d17aab8c24b5ae70931)
+- 安全研究GoSSIP
+  - [iOS entitlement 2026冬季大赏](https://mp.weixin.qq.com/s?__biz=Mzg5ODUxMzg0Ng==&mid=2247502721&idx=1&sn=82afc064b7f72e8226eb1b55d2ab2f6e)
+- 奶牛安全
+  - [数据泄露情报2026.12.20：美国高等教育790万从业人员分析](https://mp.weixin.qq.com/s?__biz=MzU4NjY0NTExNA==&mid=2247490176&idx=1&sn=254623bcd8051874d2337e717a7b9232)
 - 安全学术圈
-  - [2026年度信息网络安全公安部重点实验室开放课题指南](https://mp.weixin.qq.com/s?__biz=MzU5MTM5MTQ2MA==&mid=2247496278&idx=1&sn=daa34cc2c7cb883e9e2b5c9342a202e3)
-- 数世咨询
-  - [48小时狂扫100+零日漏洞！谷歌发布网络安全](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544867&idx=1&sn=5145239adc266996d4dca078975f2018)
-  - [48小时狂扫100+零日漏洞！谷歌发布网络安全垂域大模型Gemini Titanium](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544862&idx=1&sn=416a46535963c3cc3bf70a4d8834957c)
-- 极客公园
-  - [「中杯模型」，成为 AI 竞争焦点](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119481&idx=1&sn=d9788ddc6081f51b79abd07abd2e8a0b)
-  - [大疆之外，高秉强、李泽湘 10 年前投的这家「相机公司」，押注了「影像机器人」的另一种可能](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119474&idx=1&sn=762300c63f9abc81543d248681d112b1)
-  - [德勤数据泄漏波及 39 万名员工；追觅突发退出 CES，主办方紧急调整展位；特朗普吐槽 AI 造富：盖一辈子楼不如鼓捣破芯片 | 极客早知道](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119471&idx=1&sn=42108f14d45cfb361424d36f7ceaf8d1)
+  - [2026年度吴文俊人工智能科学技术奖形式审查结果（网络空间安全领域）](https://mp.weixin.qq.com/s?__biz=MzU5MTM5MTQ2MA==&mid=2247496282&idx=1&sn=039bd4a436e619d32c6cf509f9a962d3)
 - 安全分析与研究
-  - [企业AIDR建设路径——从MVP到自适应运营的工程化演进](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497383&idx=1&sn=096d06f7f5d9fb9fd986266966830831)
-- 青衣十三楼飞花堂
-  - [今年没有青衣十三楼技术文档的离线版](https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&mid=2247490164&idx=1&sn=9fd1c67c3481056d3dc2258e654b9ad9)
-- 吴鲁加
-  - [2026 年看过的片](https://mp.weixin.qq.com/s?__biz=Mzg5NDY4ODM1MA==&mid=2247486394&idx=1&sn=af37f57829395e9b7a4c5be2022b29b6)
+  - [AI原生威胁全景——从Prompt Injection到Agent攻击链](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497384&idx=1&sn=f68a1b007719fe8595545f8a07839284)
+- 极客公园
+  - [安娜档案馆落幕了，它曾是所有大模型的书库](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119510&idx=1&sn=7e5a3c03569f7e8d7be56e087e5ba1f6)
+  - [线性资本王淮对谈李翔：理性交给 AI，最难的决定留给自己](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119502&idx=1&sn=16b5cabcb5188d610877cbad4171f932)
+  - [尊界刹车踏板断裂调查结果公布，江汽集团发表声明致歉；Anthropic 扩大对 Claude 安全限制措施；Kimi 首款 Flash 模型曝光| 极客早知道](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119501&idx=1&sn=3fd8ee66784a39bd61188a2f103c8403)
 - 威胁猎人Threat Hunter
-  - [不改包不写脚本：外设与云手机Agent改写反作弊](https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247506233&idx=1&sn=bf87080e59c28ed733029e751cf1b906)
-- OnionSec
-  - [Finding Errors in Mathematics Textbooks](https://mp.weixin.qq.com/s?__biz=MzUyMTUwMzI3Ng==&mid=2247486656&idx=1&sn=2356a2be043a4630172f1a1c3cffab6a)
+  - [当系统零漏洞也守不住机密：AI 推理下的新暴露面](https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247506238&idx=1&sn=bdb7726c1eb9f5c828a2c57872f9dac8)
+- 丁爸 情报分析师的工具箱
+  - [【分析手册】信息、证据与可信度：判断的基础材料](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158207&idx=1&sn=e391c2d17c272878b0ee0da294d05c3b)
+- 360数字安全
+  - [北京首个人工智能安全产业园开园，360担任链主企业](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587435&idx=1&sn=9386dd04fa59c9f0809fd19359f7f334)
+- 网安寻路人
+  - [数据产权结构性分置的功能边界：资格配置与供给激励](https://mp.weixin.qq.com/s?__biz=MzIxODM0NDU4MQ==&mid=2247509012&idx=1&sn=d492e98ff0bcffb931f28eec517a53b0)
