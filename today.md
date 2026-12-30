@@ -1,250 +1,276 @@
-# 每日安全资讯（2026-12-29）
+# 每日安全资讯（2026-12-30）
 
-- 博客
-  - [晋武帝两任杨氏皇后](https://dyrnq.com/%e6%99%8b%e6%ad%a6%e5%b8%9d%e4%b8%a4%e4%bb%bb%e6%9d%a8%e6%b0%8f%e7%9a%87%e5%90%8e/)
-  - [flexible scalable elastic](https://dyrnq.com/flexible-scalable-elastic/)
-  - [北魏元和元朝元](https://dyrnq.com/%e5%8c%97%e9%ad%8f%e5%85%83%e5%92%8c%e5%85%83%e6%9c%9d%e5%85%83/)
 - Recent Commits to cve:main
-  - [Update Mon Dec 28 16:06:36 UTC 2026](https://github.com/trickest/cve/commit/187da9656f6756eb2d1cfd6c03ea59d0dd5946a9)
+  - [Update Tue Dec 29 16:50:53 UTC 2026](https://github.com/trickest/cve/commit/c86ff72d42eba47cded84c7938edd92270ae919d)
+- ElcomSoft blog
+  - [Elcomsoft Quick Triage gets AI Image Classifier](https://blog.elcomsoft.com/2026/12/elcomsoft-quick-triage-gets-ai-image-classifier/)
+- 博客
+  - [进入华北的六大通道](https://dyrnq.com/%e8%bf%9b%e5%85%a5%e5%8d%8e%e5%8c%97%e7%9a%84%e5%85%ad%e5%a4%a7%e9%80%9a%e9%81%93/)
+  - [乌桓山与鲜卑山](https://dyrnq.com/%e4%b9%8c%e6%a1%93%e5%b1%b1%e4%b8%8e%e9%b2%9c%e5%8d%91%e5%b1%b1/)
+- 安全客-有思想的安全新媒体
+  - [银企直联结算账户遭AI驱动攻击，企业如何守住资金安全？](https://www.anquanke.com/post/id/316734)
+  - [科技云报到：中国AI的另一场竞争，正在市县展开](https://www.anquanke.com/post/id/316736)
+- bunnie's blog
+  - [Name that Ware, December 2026](https://www.bunniestudios.com/blog/2026/name-that-ware-december-2026/)
+  - [Winner, Name that Ware November 2026](https://www.bunniestudios.com/blog/2026/winner-name-that-ware-november-2026/)
+- Darknet.org.uk
+  - [Chainsaw – Hunt Windows Event Logs with Sigma Rules](https://www.darknet.org.uk/2026/12/chainsaw-windows-event-log-sigma-hunting/)
 - obaby 𝐢‍𝐧⃝ void
-  - [密码保护：软柿子](https://zhongxiaojie.cn/post/2748/)
-- Application Security Blog
-  - [AI Agent Tenant Isolation: How to Test an Assistant for Leaks Between Customers (2026)](https://appsec-labs.com/ai-agent-tenant-isolation-testing/)
-  - [Signed URL Security: How to Test Storage Links and Public Buckets (2026)](https://appsec-labs.com/signed-url-and-public-bucket-testing/)
-  - [Stripe Webhook Security: How to Test That No Plan Opens Without Payment (2026)](https://appsec-labs.com/stripe-webhook-security-testing/)
-  - [GraphQL Security Testing: A Checklist Before Production (2026)](https://appsec-labs.com/graphql-security-testing-checklist/)
-- Objective-See's Blog
-  - [Umber Finch 🐦](https://objective-see.org/blog/blog_0x8B.html)
-- Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!
-  - [LiteloaderCC](https://kitploit.com/en/tools/github/liteloadercc/liteloadercc)
-  - [Win11Debloat v2026.12.28](https://kitploit.com/en/posts/win11debloat-337ef0ccb379fb07)
-  - [AI-Gateway-Security-Top-10](https://kitploit.com/en/tools/github/owasp/ai-gateway-security-top-10)
-  - [X-IT](https://kitploit.com/en/tools/github/piratesshield/x-it)
-  - [fsend](https://kitploit.com/en/tools/github/polius/fsend)
-  - [unleashed-firmware — Updated!](https://kitploit.com/en/posts/unleashed-firmware-b42482d833b86775)
-  - [cowrie v3.1.14](https://kitploit.com/en/posts/cowrie-6574fb3bc40c9393)
-  - [brave-browser v1.104.29](https://kitploit.com/en/posts/brave-browser-d12df9f3962affc9)
-  - [jadx — Updated!](https://kitploit.com/en/posts/jadx-3b37ded02ad9279d)
-  - [Abracadabra V3.8.2](https://kitploit.com/en/posts/abracadabra-b1329d66ff30f543)
-- Securelist
-  - [What happens after infection? A look at common C2 communication methods](https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/)
+  - [熊猫烧香](https://zhongxiaojie.cn/post/2776/)
+- Darknet.org.uk
+  - [Chainsaw – Hunt Windows Event Logs with Sigma Rules](https://www.darknet.org.uk/2026/12/chainsaw-windows-event-log-sigma-hunting/)
 - Malwarebytes
-  - [2026: The year cybercriminals hired an AI workforce](https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce)
-  - [A week in security (December 21 – December 27)](https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2)
-- Hanno's blog
-  - [Insecure RSA Keys in China's Passport-issuing certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
-- Over Security
-  - [Japan suspends some online services after My Number Portal breach](https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/)
-  - [Blackboard confirms security breach behind global LMS outage](https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/)
-  - [Leaked.cx breach: dump shows attack began five days earlier](https://ransomnews.com/leaked-cx-database-dump-analysis-2026/)
-  - [Why does every tech company want you to talk to AI?](https://catchingphish.com/why-does-every-tech-company-want-you-to-talk-to-ai/)
-  - [HaloPSA urges self-hosted users to go offline amid zero-day attacks](https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/)
-  - [University of Arizona delays classes after cyberattack](https://therecord.media/arizona-cyberattack-university-ai)
-  - [Cyberattack disrupts access to hundreds of scientific journals](https://therecord.media/cyberattack-disrupts-access-to-science-journals)
-  - [Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees](https://therecord.media/cyberattack-targets-hamburg-hacker-conference)
-  - [Coinbase confirms security incident after $84 million stolen on Christmas Day](https://therecord.media/coinbase-crypto-theft-cyberattack)
-  - [GatedRelay: Your Server, Their Relay](https://flare.io/learn/resources/blog/gatedrelay-relay-servers-intrusion)
-  - [Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
-  - [Anthropic removes Claude app system scanner after backlash](https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/)
-  - [Leaked.cx - 327,296 breached accounts](https://haveibeenpwned.com/Breach/LeakedCx)
-  - [French law firm whose clients include Telegram’s Durov confirms cyberattack](https://therecord.media/france-cyberattack-ransomware-anubis)
-  - [Numa: reading the manual behind the IOCs](https://andpalmier.com/posts/numa-manual-behind-iocs/)
-  - [Microsoft to disable Exchange Online basic auth by default in January](https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/)
-  - [Microsoft Teams now lets admins block custom file extensions](https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/)
-  - [Christmas cyberattack on Krakow disrupts parking payments, municipal services](https://therecord.media/krakow-poland-cyberattack-outages)
-  - [Mouvement Réformateur - 57,678 breached accounts](https://haveibeenpwned.com/Breach/MR)
-  - [Gaza's Satellite Pictures Stopped Running A Day Late In November](https://secjuice.com/gazas-satellite-pictures-stopped-running-a-day-late-in-november/)
-  - [Academic publishing giant Springer Nature hit by cyberattack](https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/)
-  - [BLEShark Nano Review: A Pocket Gadget That Makes Wi-Fi and Bluetooth Visible](https://www.mobile-hacker.com/2026/12/28/bleshark-nano-review-a-pocket-gadget-that-makes-wi-fi-and-bluetooth-visible/)
-  - [What happens after infection? A look at common C2 communication methods](https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/)
-  - [musana/CF-Hero: CF-Hero is a reconnaissance tool that uses multiple data sources to discover the origin IP addresses of Cloudflare-protected web applications](https://github.com/musana/CF-Hero)
-  - [An iPhone Exploit Kit on Lavazza’s and Other Companies’ Websites](https://intel.askharis.com/global/ah-gl-2026-005/)
-- 火绒安全
-  - [诚邀渠道合作伙伴共启新征程](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539658&idx=2&sn=5baf2c6d283eea30d6692be8aa013d7f)
-  - [岁末攻防加剧｜火绒构建企业终端安全防护屏障](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539658&idx=1&sn=7557d765e77491ba8eeb0dea2a63848f)
-- 安全内参
-  - [圣诞节遭网络攻击，知名交易所近6亿元资产被盗](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517137&idx=2&sn=5114640acb70feacf959f7009821b289)
-  - [高额损失事件不断，国内网络安全正在遭受AI攻击冲击？](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517137&idx=1&sn=1539dbd52dfdeadecd5ccca691629336)
-- Javvad Malik
-  - [Breach of Confidence — 28 December 2026](https://javvadmalik.com/2026/12/28/breach-of-confidence-28-december-2026/)
+  - [If your phone is lost or stolen, do these 5 things first](https://www.malwarebytes.com/blog/mobile/2026/12/if-your-phone-is-lost-or-stolen-do-these-5-things-first)
+- Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!
+  - [skyvern v1.0.60](https://kitploit.com/en/posts/skyvern-33e411292a6dad2f)
+  - [dualcoll](https://kitploit.com/en/tools/github/kpdyer/dualcoll)
+  - [instaloader v4.16.2](https://kitploit.com/en/posts/instaloader-517ad6a21af147a1)
+  - [bitcoin v32.2](https://kitploit.com/en/posts/bitcoin-e9bd584b5facd15d)
+  - [ARTEX — Updated!](https://kitploit.com/en/posts/artex-638cecc3cd55f474)
+  - [awesome-osint — Updated!](https://kitploit.com/en/posts/awesome-osint-ca9d458aff7379ac)
+  - [a-better-antivirus](https://kitploit.com/en/tools/github/vulnix0x4/a-better-antivirus)
+  - [wazuh v5.0.1-rc1](https://kitploit.com/en/posts/wazuh-f229074ecc18dc9a)
+  - [boruta](https://kitploit.com/en/tools/github/pbsec/boruta)
+  - [PowerGuard](https://kitploit.com/en/tools/github/tenroot/powerguard)
+- daniel.haxx.se
+  - [mandatory libcurl examples](https://daniel.haxx.se/blog/2026/12/29/mandatory-libcurl-examples/)
+- ZeddYu’s Blog
+  - [HTTP/2 Downgrade Attacks on ALB-Style Reverse Proxies: A Parsing Differential Across 12 Cloud Load Balancers](https://blog.zeddyu.info/2026/12/29/http2-downgrade-parsing-differential-cloud-load-balancers/)
+- Panda's Blog
+  - [大模型强化学习后训练五年演进（2022–2026）：从 RLHF、GRPO 到 Agentic RL](https://www.cnpanda.net/talksafe/rl-post-training-2022-2026.html)
+- text/plain
+  - [Fall Races](https://textslashplain.com/2026/12/29/fall-races-2/)
 - 安全圈
-  - [【安全圈】圣诞劫案：Coinbase失血8000万美元公告只称少量自有资金](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080528&idx=3&sn=ab51480ca430db13373dfdfff0d1a1a8)
-  - [【安全圈】Rust重写微信协议：开源客户端可接AI代聊](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080528&idx=2&sn=4bd045ff4815ec80941d6c7001cf96f4)
-  - [【安全圈】Claude桌面版暗查136项设备指纹：7890端口一占即贴代理标签](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080528&idx=1&sn=1cf730b6f61c8433e2574d828d0db00b)
-- Have I Been Pwned latest breaches
-  - [Leaked.cx - 327,296 breached accounts](https://haveibeenpwned.com/Breach/LeakedCx)
-  - [Mouvement Réformateur - 57,678 breached accounts](https://haveibeenpwned.com/Breach/MR)
+  - [【安全圈】新买安卓掌机闪存磨损已达50%：回收UFS芯片混进新机](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080543&idx=3&sn=194a4707152a7e16536a6ab121f4a563)
+  - [【安全圈】银企直联遭AI攻击：公安部要求立即排查OA与ERP](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080543&idx=2&sn=55b86672761eb0821c5635e448fc3e60)
+  - [【安全圈】Anthropic承认Claude移动端曾采集数据：测试代码已下线](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080543&idx=1&sn=84888e08bc635eb5e1d028b34e7fac03)
+- 火绒安全
+  - [诚邀渠道合作伙伴共启新征程](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539664&idx=3&sn=343da73913ecc87673469eb386b4ee6e)
+  - [元旦佳节 火绒与您安全相伴](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539664&idx=2&sn=b559e555fcf49858728ecfad7364aa0d)
+  - [攻坚银河麒麟V11适配 火绒安全获麒麟软件感谢信](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539664&idx=1&sn=be72f1e7c7e944486f0582a42bce8fc5)
 - Chaos Computer Club - last 100 events feed
-  - [Wie und warum wir Matrix-Chats moderieren (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-2743-eng-Wie_und_warum_wir_Matrix-Chats_moderieren.mp4)
-  - [The ISA Beneath the ISA: Decompiling AMD Zen 5 Microcode (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-2986-por-The_ISA_Beneath_the_ISA_Decompiling_AMD_Zen_5_Microcode.mp4)
-  - [Reverse-engineer a Tesla BMS for fun and ... loss-prevention. (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3074-fra-Reverse-engineer_a_Tesla_BMS_for_fun_and_loss-prevention.mp4)
-  - [Lightning Talks – Tag 3 (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-2579-fra-Lightning_Talks_-_Tag_3.mp4)
-  - [Dein Auto - Dein Recht auf Reparatur (…und Privatsphäre) (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3918-fra-Dein_Auto_-_Dein_Recht_auf_Reparatur_und_Privatsphaere.mp4)
-  - [Model Citizen iPhone – Wie der Staat bei Apple zur Miete wohnt (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-2887-deu-Model_Citizen_iPhone_-_Wie_der_Staat_bei_Apple_zur_Miete_wohnt.mp4)
-  - [Nur mal kurz die Demokratie retten – auf der Suche nach dem inneren Erwachsenen (40c3)](https://cdn.media.ccc.de/congress/2026/h264-sd/40c3-110835-deu-Nur_mal_kurz_die_Demokratie_retten_-_auf_der_Suche_nach_dem_inneren_Erwachsenen_sd.mp4)
-  - [Masters, (bloody) Marys & Margueritas : (modern) Prometheus reloaded (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3044-pol-Masters_bloody_Marys_Margueritas_modern_Prometheus_reloaded.mp4)
-  - [Always Listening: Turning Amazon's FireTV Stick into an over-the-air spying device (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-2662-deu-Always_Listening_Turning_Amazons_FireTV_Stick_into_an_over-the-air_spying_device.mp4)
-  - [5€ for the Telephone Infrastructure of 3 Countries - a Story of e164.arpa (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-2624-fra-5_for_the_Telephone_Infrastructure_of_3_Countries_-_a_Story_of_e164arpa.mp4)
-  - [Haecksen: Was war, was ist, was wird? (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3956-spa-Haecksen_Was_war_was_ist_was_wird.mp4)
-  - [From Frustration to Action: Building a Civic-Tech Movement from Taiwan to (Eastern) Germany (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3659-deu-From_Frustration_to_Action_Building_a_Civic-Tech_Movement_from_Taiwan_to_Eastern_Germany.mp4)
-  - [Rosa Listen, oder: Selbstbestimmt in die Vorratsdatenspeicherung (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3121-fra-Rosa_Listen_oder_Selbstbestimmt_in_die_Vorratsdatenspeicherung.mp4)
-  - [Hack the Flush – warum wir unser Sanitärsystem neu programmieren müssen (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3662-fra-Hack_the_Flush_-_warum_wir_unser_Sanitaersystem_neu_programmieren_muessen.mp4)
-  - [gpwn: Exploiting ISP Infrastructure over Fiber, Telecom Drive-Bys and Wiretapping the Neighborhood (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3427-deu-gpwn_Exploiting_ISP_Infrastructure_over_Fiber_Telecom_Drive-Bys_and_Wiretapping_the_Neighborhood.mp4)
-  - [Leistungsmissbrauch ist ihr Hobby - Unterwegs in der Repressions-Maschinerie der Jobcenter (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3147-deu-Leistungsmissbrauch_ist_ihr_Hobby_-_Unterwegs_in_der_Repressions-Maschinerie_der_Jobcenter.mp4)
-  - [Form over Function: Reversing, Rooting, and Liberating the Formlabs Form3L 3D Printer (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3828-fra-Form_over_Function_Reversing_Rooting_and_Liberating_the_Formlabs_Form3L_3D_Printer.mp4)
-  - [Och Menno: Military grade Mode (40c3)](https://cdn.media.ccc.de/congress/2026/h264-sd/40c3-110807-deu-Och_Menno_Military_grade_Mode_sd.mp4)
-  - [The EU Kids Act or: The End of the Internet as We Know It (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3069-por-The_EU_Kids_Act_or_The_End_of_the_Internet_as_We_Know_It.mp4)
-  - [The headaches of modern secure messaging design (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3563-fra-The_headaches_of_modern_secure_messaging_design.mp4)
-  - [Netflix on the Autobahn (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-2897-eng-Netflix_on_the_Autobahn.mp4)
-  - [Cryptographic or Cryptic? The Surprisingly Complex Architecture That Secures Global Routing (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3554-eng-Cryptographic_or_Cryptic_The_Surprisingly_Complex_Architecture_That_Secures_Global_Routing.mp4)
-  - [Ultraschall: die 5 größten Probleme unserer Software und wie wir sie lösen wollen (2026er Edition) (40c3)](https://cdn.media.ccc.de/congress/2026/h264-sd/40c3-110844-deu-Ultraschall_die_5_groessten_Probleme_unserer_Software_und_wie_wir_sie_loesen_wollen_2026er_Edition_sd.mp4)
-  - [Podjournal-Jahresrückblick 2026 (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-110810-deu-Podjournal-Jahresrueckblick_2026_hd.mp4)
-  - [Sun in – electricity out. How does a solar cell work? (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3588-lav-Sun_in_-_electricity_out_How_does_a_solar_cell_work.mp4)
-  - [Have you tried turning it off and on again? The rising threat of destructive embedded wiper malware against critical infrastructure. (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-2987-deu-Have_you_tried_turning_it_off_and_on_again_The_rising_threat_of_destructive_embedded_wiper_malware_against_critical_infrastructure.mp4)
-  - [We have forgotten that privacy is a means, not a goal (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3134-por-We_have_forgotten_that_privacy_is_a_means_not_a_goal.mp4)
-  - [Hot on the trail of the .exe (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3769-pol-Hot_on_the_trail_of_the_exe.mp4)
-  - ["Edith-Anne did this in 1848 and hated every stitch" - Embroidery  between oppression and empowerment (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3135-spa-Edith-Anne_did_this_in_1848_and_hated_every_stitch_-_Embroidery_between_oppression_and_empowerment.mp4)
-  - [FOSDEM VideoBox and ConfCam (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3076-pol-FOSDEM_VideoBox_and_ConfCam.mp4)
-  - [Wer hat Angst vor'm Replikant? Ein Bioprinting Faktencheck. (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3091-spa-Wer_hat_Angst_vorm_Replikant_Ein_Bioprinting_Faktencheck.mp4)
-- Schneier on Security
-  - [Backdoor in Debian Linux](https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html)
+  - [From Finding Bugs to Shipping Fixes: Scaling Firefox Security in the Age of LLMs (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3109-fra-From_Finding_Bugs_to_Shipping_Fixes_Scaling_Firefox_Security_in_the_Age_of_LLMs.mp4)
+  - [Digital Rite of Passage - a framework for guiding kids into digital life (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3184-deu-Digital_Rite_of_Passage_-_a_framework_for_guiding_kids_into_digital_life.mp4)
+  - [Hacker Jeopardy (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3512-spa-Hacker_Jeopardy.mp4)
+  - [Virtualizing and Understanding Apple's Secure Page Table Monitor on m1n1 to Support Asahi Linux (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3316-jpn-Virtualizing_and_Understanding_Apples_Secure_Page_Table_Monitor_on_m1n1_to_Support_Asahi_Linux.mp4)
+  - [DIE WELT IST EINE PUDEL (40c3)](https://cdn.media.ccc.de/congress/2026/h264-sd/40c3-4096-deu-DIE_WELT_IST_EINE_PUDEL_sd.mp4)
+  - [Teaching a Tentacle to Flinch: Building an Artificial Nervous System from Oscillators (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3270-spa-Teaching_a_Tentacle_to_Flinch_Building_an_Artificial_Nervous_System_from_Oscillators.mp4)
+  - [Collective Bug Hunting in China: Team Dynamics and the Changing Hacker Community (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-2691-deu-Collective_Bug_Hunting_in_China_Team_Dynamics_and_the_Changing_Hacker_Community.mp4)
+  - [Denial, anger and bargaining when mathematics meets the machine (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3478-fra-Denial_anger_and_bargaining_when_mathematics_meets_the_machine.mp4)
+  - [Security Nightmares (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-2751-deu-Security_Nightmares.mp4)
+  - [Two wires, 27 volts, no manual: reverse engineering the BTicino MyHOME bus (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-2899-eng-Two_wires_27_volts_no_manual_reverse_engineering_the_BTicino_MyHOME_bus.mp4)
+  - [Model Citizens Need Privacy Tools: The legal threats and defending against them. (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3739-por-Model_Citizens_Need_Privacy_Tools_The_legal_threats_and_defending_against_them.mp4)
+  - [Kleines Budget, großes Kino: Praxis-Hacks für unabhängige Kinos (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3674-spa-Kleines_Budget_grosses_Kino_Praxis-Hacks_fuer_unabhaengige_Kinos.mp4)
+  - [Kneipe - DIY Modular Live Set / Talk (40c3)](https://cdn.media.ccc.de/congress/2026/h264-sd/40c3-3464-eng-Kneipe_-_DIY_Modular_Live_Set_Talk_sd.mp4)
+  - [Confidential VMs do not keep prompts confidential (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3766-deu-Confidential_VMs_do_not_keep_prompts_confidential.mp4)
+  - [Beweise aus offenen Quellen: Wie OSINT zivile Opfer und Zerstörung in der Ukraine, Syrien und Gaza dokumentiert (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3738-fra-Beweise_aus_offenen_Quellen_Wie_OSINT_zivile_Opfer_und_Zerstoerung_in_der_Ukraine_Syrien_und_Gaza_dokumentiert.mp4)
+  - [Emulating the baseband (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3179-eng-Emulating_the_baseband.mp4)
+  - [Ooops they did it again (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-4034-por-Ooops_they_did_it_again.mp4)
+  - [Mobile Linux in 2026: Phosh, BengalOS and NixOS on Real Phones (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3622-deu-Mobile_Linux_in_2026_Phosh_BengalOS_and_NixOS_on_Real_Phones.mp4)
+  - [40C3 Infrastructure Review (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3358-fra-40C3_Infrastructure_Review.mp4)
+  - [Der Parrafraktor zwischen Determinismus und Chaos: Mit 36 steuerbaren Spiegeln fokussiertes Licht im Raum zerlegen (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3485-eng-Der_Parrafraktor_zwischen_Determinismus_und_Chaos_Mit_36_steuerbaren_Spiegeln_fokussiertes_Licht_im_Raum_zerlegen.mp4)
+  - [„Sicher für wen?“ – Überwachung und Verdrängung am Hamburger Hauptbahnhof und was andere Städte und Länder anders machen (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-3424-por-Sicher_fuer_wen_-_Ueberwachung_und_Verdraengung_am_Hamburger_Hauptbahnhof_und_was_andere_Staedte_und_Laender_anders_machen.mp4)
+  - [Don't Trust Trusted Execution Environments (Unless You Know How to Break Them) (40c3)](https://cdn.media.ccc.de/congress/2026/h264-hd/40c3-2965-fra-Dont_Trust_Trusted_Execution_Environments_Unless_You_Know_How_to_Break_Them.mp4)
+- Over Security
+  - [Happy 17th Birthday to KrebsOnSecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
+  - [Wyoming latest state to declare state of emergency after series of cyber intrusions](https://therecord.media/wyoming-state-government-cyberattacks)
+  - [DarkSword / Coruna iOS exploit kit: lure page or hacked site that takes over iPhones and steals crypto wallets | ScanMalware.com](https://scanmalware.com/hunts/2119f0fc-311e-44a6-ba31-ef4f89105824)
+  - [iPhone Stealer Hides Its Server List in Nike and Facebook Logos](https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos)
+  - [PaperCut patches seven flaws exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/)
+  - [pois0nSword: From Renderer R/W to Native Calls on iOS 26.1](https://varik.dev/blog/jsc/pois0nsword-native-calls)
+  - [Sony notifies players their data may be used for AI training, months after changing privacy policy](https://therecord.media/playstation-privacy-policy-ai)
+  - [Hackers exploit critical RCE flaw in ByteDance AI agent](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/)
+  - [Troomi Wireless: "Military-Grade Security" for Kids, Zero-Grade Security in Practice](https://pentester.ca/blog/troomi)
+  - [Google Gemini Hacked: Code for Two AI Models Stolen Over Christmas](https://thecyberexpress.com/google-gemini-breach-hacker-steals-code/)
+  - [Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty](https://therecord.media/starlink-hack-vienna-students)
+  - [Wyoming declares state of emergency after flood of cyberattacks](https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/)
+  - [Testing environment for two AI models penetrated by attacker, Google says](https://therecord.media/google-gemini-cyberattack-ai)
+  - [Google confirms hackers stole Gemini 4 AI model code in breach](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/)
+  - [Hidden Claude Code data collector used on less than 10% of users](https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/)
+  - [Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach](https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach)
+  - [Citrix says breach exposed customers’ device management credentials](https://therecord.media/citrix-cyberattack-breach-cloud)
+  - [Falsa attivazione SPID: un kit multi-banca con operatore ruba le credenziali di home banking](https://cert-agid.gov.it/news/falsa-attivazione-spid-un-kit-multi-banca-con-operatore-ruba-le-credenziali-di-home-banking/)
+  - [Deception Traps Explained: Honeytoken vs. Honeypot vs. Canary Token](https://bfore.ai/blog/deception-traps-explained-honeytoken-vs-honeypot-vs-canary-token/)
+  - [Russia arrests cybersecurity executive suspected of spying for Ukraine](https://therecord.media/russia-ukraine-cyber-arrest-fsb)
+  - [GhostWaves and GHOSTBLADE: How Coruna and DarkSword Evolved into Multi-Chain iOS Delivery Hubs](https://zimperium.com/blog/ghostwaves-and-ghostblade-how-coruna-and-darksword-evolved-into-multi-chain-ios-delivery-hubs)
+  - [Red Hat takes Ansible Galaxy offline following security breach](https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/)
+  - [Voided.to dump: 14,435 accounts and $11,630 in sales](https://ransomnews.com/voided-to-database-dump-analysis-2026/)
+  - [How to Vet a Red Team Vendor: A Buyer’s Checklist](https://www.group-ib.com/blog/red-team-vendor-checklist/)
+  - [Microsoft Defender fails to block malicious sites on iPhones](https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/)
+  - [Chainsaw – Hunt Windows Event Logs with Sigma Rules](https://www.darknet.org.uk/2026/12/chainsaw-windows-event-log-sigma-hunting/)
+  - [Threat Coverage Digest: 800+ New Detection Rules and New In-Depth Malware Reports](https://any.run/cybersecurity-blog/december-threat-coverage-2026/)
+- rtl-sdr.com
+  - [Ether Browser: A Windows Browser-Like FM/AM Receiver for RTL-SDR with a Station Map and Hunt Mode](https://www.rtl-sdr.com/ether-browser-a-windows-browser-like-fm-am-receiver-for-rtl-sdr-with-a-station-map-and-hunt-mode/)
+  - [PlaneCam Tracker: Automatically Point a PTZ Camera at Aircraft with ADS-B and an RTL-SDR](https://www.rtl-sdr.com/planecam-tracker-automatically-point-a-ptz-camera-at-aircraft-with-ads-b-and-an-rtl-sdr/)
+  - [WinDvb: Watch DVB-T TV on Windows with an RTL-SDR without Changing Drivers](https://www.rtl-sdr.com/windvb-watch-dvb-t-tv-on-windows-with-an-rtl-sdr-without-changing-drivers/)
+- SANS Internet Storm Center, InfoCON: green
+  - [ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)](https://isc.sans.edu/diary/rss/33660)
+  - [Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)](https://isc.sans.edu/diary/rss/33658)
+- Javvad Malik
+  - [Nobody Has Ever Read Your Privacy Policy](https://javvadmalik.com/2026/12/29/nobody-has-ever-read-your-privacy-policy/)
+- TG Soft Software House - News
+  - [<strong>Vir.IT eXplorer PRO</strong><strong> </strong>supera con il massimo risultato, l'ultimo <strong>test</strong> effettuato a<strong>&nbsp;Novembre 2026</strong> da <strong>AppEsteem </strong>per i <strong>prodotti AV DeceptorFighters</strong>](http://www.tgsoft.it/italy/news_archivio.asp?id=1807)
 - Full Disclosure
-  - [Linux Kernel All Supported Versions -- NVM Express (NVMe) Multipath Asymmetric Namespace Access Log Buffer Reallocated Without Holding Its Own Lock](https://seclists.org/fulldisclosure/2026/Dec/86)
-  - [Linux Kernel All Supported Versions -- USB DesignWare Hi-Speed OTG (DWC2) Non-Isochronous Descriptor-DMA Chain-Limit Out-of-Bounds Write](https://seclists.org/fulldisclosure/2026/Dec/85)
-  - [Linux Kernel All Supported Versions -- Bluetooth Security Manager Protocol Responder Silently Falls Back from Secure Connections to Legacy Just Works Pairing](https://seclists.org/fulldisclosure/2026/Dec/84)
-  - [Linux Kernel All Supported Versions -- Intel Wireless (iwlwifi) Firmware-Debug Internal-Buffer Region Size Computation Integer Overflow Causes Heap Buffer Overflow](https://seclists.org/fulldisclosure/2026/Dec/83)
-  - [Linux Kernel All Supported Versions -- Denial of Service (DoS) via Unbounded Status-Polling Loops](https://seclists.org/fulldisclosure/2026/Dec/82)
-  - [Linux Kernel All Supported Versions -- Korina Ethernet Media-Check Timer Non-Synchronous Delete on Close](https://seclists.org/fulldisclosure/2026/Dec/81)
-  - [SCHUTZWERK-SA-2026-003: Insecure Password Hashing Algorithm in Novalys Visual Guard Repository](https://seclists.org/fulldisclosure/2026/Dec/80)
-  - [SCHUTZWERK-SA-2026-002: Privilege Escalation in Novalys Visual Guard Database through Role Misconfiguration](https://seclists.org/fulldisclosure/2026/Dec/79)
-- KitPloit - PenTest Tools!
-  - [LiteloaderCC](https://kitploit.com/en/tools/github/liteloadercc/liteloadercc)
-  - [Win11Debloat v2026.12.28](https://kitploit.com/en/posts/win11debloat-337ef0ccb379fb07)
-  - [AI-Gateway-Security-Top-10](https://kitploit.com/en/tools/github/owasp/ai-gateway-security-top-10)
-  - [X-IT](https://kitploit.com/en/tools/github/piratesshield/x-it)
-  - [fsend](https://kitploit.com/en/tools/github/polius/fsend)
-  - [unleashed-firmware — Updated!](https://kitploit.com/en/posts/unleashed-firmware-b42482d833b86775)
-  - [cowrie v3.1.14](https://kitploit.com/en/posts/cowrie-6574fb3bc40c9393)
-  - [brave-browser v1.104.29](https://kitploit.com/en/posts/brave-browser-d12df9f3962affc9)
-  - [jadx — Updated!](https://kitploit.com/en/posts/jadx-3b37ded02ad9279d)
-  - [Abracadabra V3.8.2](https://kitploit.com/en/posts/abracadabra-b1329d66ff30f543)
-- Deeplinks
-  - [Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us](https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us)
+  - [Apple Inc - Heap-Buffer Overflow in Mach-O Chained Fixups	Validation](https://seclists.org/fulldisclosure/2026/Dec/93)
+  - [Apple Inc -Stack-Based Out-of-Bounds Read in Mach-O Export	Trie Parsing](https://seclists.org/fulldisclosure/2026/Dec/92)
+  - [WinBtrfs — Stack-Based Buffer Overflow in mkbtrfs.exe](https://seclists.org/fulldisclosure/2026/Dec/91)
+  - [Telegram for iOS 13.5/13.5.1: MP4 reachability and stock-client impact of FFmpeg CVE-2026-131060](https://seclists.org/fulldisclosure/2026/Dec/90)
+  - [Linux Kernel All Supported Versions -- Device Core `waiting_for_supplier`/`state_synced`/`coredump` Sysfs Removal Self-Deadlocks Against Each Attribute's Own `device_lock()`-Taking Callback](https://seclists.org/fulldisclosure/2026/Dec/89)
+  - [0day Rubbish batch 22 - 6 advisories (2 unauthenticated) in closed-source products](https://seclists.org/fulldisclosure/2026/Dec/88)
+  - [Unauthenticated launch chains in diagnostic imaging media handed to patients: four packaging kits (GCVE-128-2026-0002, -0003, -0004)](https://seclists.org/fulldisclosure/2026/Dec/87)
+- Shostack & Friends Blog
+  - [Why did Anthropic stock pop?](https://shostack.org/blog/why-did-anthropic-stock-pop/)
+- Daniel Miessler
+  - [The Two Files That Run Our AI](https://danielmiessler.com/blog/two-files-run-our-ai?utm_source=rss&utm_medium=feed&utm_campaign=website)
 - The Hacker News
-  - [⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html)
-  - [React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget](https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html)
-  - [Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation](https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html)
-  - [CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo](https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html)
-  - [Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic](https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html)
-  - [Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups](https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html)
-  - [Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)
-  - [Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled](https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html)
-  - [Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public](https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html)
-  - [Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks](https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html)
+  - [Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html)
+  - [Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code](https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html)
+  - [QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough](https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html)
+  - [New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html)
+  - [Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)
+  - [A Defensive Framework to Mitigate Agentic Attacks](https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html)
+  - [CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws](https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html)
+  - [Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)
+  - [Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html)
+  - [Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One](https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html)
+  - [Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation](https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html)
+  - [PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution](https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html)
+  - [What Happens When Security Teams Give AI a Goal Instead of a Task](https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html)
+  - [Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens](https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html)
+  - [mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server](https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html)
+- KitPloit - PenTest Tools!
+  - [skyvern v1.0.60](https://kitploit.com/en/posts/skyvern-33e411292a6dad2f)
+  - [dualcoll](https://kitploit.com/en/tools/github/kpdyer/dualcoll)
+  - [instaloader v4.16.2](https://kitploit.com/en/posts/instaloader-517ad6a21af147a1)
+  - [bitcoin v32.2](https://kitploit.com/en/posts/bitcoin-e9bd584b5facd15d)
+  - [ARTEX — Updated!](https://kitploit.com/en/posts/artex-638cecc3cd55f474)
+  - [awesome-osint — Updated!](https://kitploit.com/en/posts/awesome-osint-ca9d458aff7379ac)
+  - [a-better-antivirus](https://kitploit.com/en/tools/github/vulnix0x4/a-better-antivirus)
+  - [wazuh v5.0.1-rc1](https://kitploit.com/en/posts/wazuh-f229074ecc18dc9a)
+  - [boruta](https://kitploit.com/en/tools/github/pbsec/boruta)
+  - [PowerGuard](https://kitploit.com/en/tools/github/tenroot/powerguard)
+- 安全内参
+  - [银企直联遭AI攻击损失高达数千万元，公安部紧急预警](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517145&idx=2&sn=e44a250fc4a2c7169a36efec0f2f3c4c)
+  - [一银行个人账户遭未授权转账，上千名客户受影响](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517145&idx=1&sn=0d7a33dca898b285846963844343373d)
+- Schneier on Security
+  - [On the AI Cryptography “Crisis”](https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html)
+- Krebs on Security
+  - [Happy 17th Birthday to KrebsOnSecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
+- 腾讯玄武实验室
+  - [每日安全动态推送(26/12/29)](https://mp.weixin.qq.com/s?__biz=MzA5NDYyNDI0MA==&mid=2651960628&idx=1&sn=30c88f69ac953942a670cdcf4526c2fc)
 - Security Affairs
-  - [Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find](https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html)
-  - [The Hidden Links Between Dataflow Security, Mossad Veterans and Israel’s Cyber Industry](https://securityaffairs.com/206739/intelligence/the-hidden-links-between-dataflow-mossad-veterans-and-israels-cyber-industry.html)
-  - [INTERPOL ‘s Operation HAECHI VII Seizes USD 142 Million, Identifies 5,760 Suspects](https://securityaffairs.com/206725/security/interpol-operation-haechi-vii-seizes-usd-142-million-identifies-5760-suspects.html)
-  - [Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions](https://securityaffairs.com/206713/cyber-crime/cyberattacks-put-banks-on-alert-as-ai-accelerates-threats-against-financial-institutions.html)
-  - [EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware](https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html)
-- 威努特安全网络
-  - [等保合规，业务无扰！威努特油田地面储气工程网络安全方案](https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145738&idx=1&sn=2b82592e830c48ce0574bae297526ea3)
-- 长亭安全应急响应中心
-  - [【已复现】企业资金安全风险需警惕：金蝶 EAS Cloud、云苍穹与云星空多个RCE漏洞通告](https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493687&idx=1&sn=6bc8953bef52b97b3c724dc507c85449)
+  - [Hackers Breach Google Testing Environment and Steal Gemini Code](https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html)
+  - [Dutch Banks Face Cyber Threats as Customers Lose Online Access](https://securityaffairs.com/206840/security/dutch-banks-face-cyber-threats-as-customers-lose-online-access.html)
+  - [U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog](https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
+  - [Vim Flaw Allows Command Execution When Opening Text Files](https://securityaffairs.com/206785/security/vim-flaw-allows-command-execution-when-opening-text-files.html)
+  - [Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says](https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html)
+- Deeplinks
+  - [Meeting the Moment: A Better Internet, Not a Smaller One](https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one)
+  - [Meeting the Moment: How EFF Defended The Right To Speak Out Online](https://www.eff.org/deeplinks/2026/12/meeting-moment-how-eff-defended-right-speak-out-online)
 - 安全客
-  - [多所高校紧急通知：勒索病毒叠加AI，正在加密论文和实验数据](https://mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA==&mid=2649791428&idx=1&sn=6e6796fffd505ba369d9db18afed9713)
-- 雷神众测
-  - [雷神众测漏洞周报2026.12.21-2026.12.27](https://mp.weixin.qq.com/s?__biz=MzI0NzEwOTM0MA==&mid=2652504072&idx=1&sn=2424471f85a429aaffb8548823054113)
-- 微步在线研究响应中心
-  - [已复现！Jira ScriptRunner 远程代码执行漏洞（SRJIRA-8436）](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509217&idx=1&sn=6f2ad59835382a03a4c75e48cd959a6f)
+  - [Claude桌面端被拆穿：153项查询，偷偷扫你电脑](https://mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA==&mid=2649791441&idx=1&sn=4661b096d1be8061a283a442b291bb14)
+- 长亭安全应急响应中心
+  - [【已复现】金蝶 EAS 银企平台认证绕过漏洞](https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493692&idx=1&sn=70d0846cf34e4fa1d5b7d61053acdf81)
 - 天黑说嘿话
-  - [CVE-2026-126983：SMB签名伪造与防护](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486651&idx=1&sn=1219d0438f3897b862dabd8d06dded9c)
-- 二道情报贩子
-  - [三大行被曝上调安全预算：AI攻击与量子加密改造同时压向银行业](https://mp.weixin.qq.com/s?__biz=MzU5NTA3MTk5Ng==&mid=2247490148&idx=1&sn=c21cc0147d5522f04a267370cc007e1d)
-- 梦之光芒的电子梦
-  - [当所有人向 AI 许愿时，人类创造了新神](https://mp.weixin.qq.com/s?__biz=MzUyODQ0MTE2MQ==&mid=2247483826&idx=1&sn=b392c4d11b43665b56645c258ecb8458)
-- 代码卫士
-  - [Apache ActiveMQ 严重漏洞可导致未认证RCE](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528042&idx=2&sn=ac62ed091795983e587083c33b3017e2)
-  - [MongoDB 提醒注意可导致管理员密码重置的严重漏洞](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528042&idx=1&sn=00b8651616914e049a90c5eb2c1a3e08)
-- 君哥的体历
-  - [银企直联资金安全的风险、应对与验证](https://mp.weixin.qq.com/s?__biz=MzI2MjQ1NTA4MA==&mid=2247492711&idx=1&sn=cbb99a511e96b63f7ab4468a3b779e72)
-- 信安之路
-  - [一个 XSS 漏洞，竟然获得 2.6 万漏洞赏金！](https://mp.weixin.qq.com/s?__biz=MzI5MDQ2NjExOQ==&mid=2247500688&idx=1&sn=e68a35f653709672150dd63fb83f40f5)
-- 云鼎实验室
-  - [踏浪出海，行稳致远｜TSecCon2026出海安全沙龙精彩回顾](https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498423&idx=1&sn=e00fa96333d0d83cb0aa88b70a06577f)
-- 红日安全
-  - [黑客用AI打穿美国司法部，却把自己的攻击日志留在了网上](https://mp.weixin.qq.com/s?__biz=MzI4NjEyMDk0MA==&mid=2649852341&idx=1&sn=36c74fa7ae9ee21f225941684a106461)
-  - [Cursor谢幕：马斯克600亿美元买下四个月就除名，程序员用脚投票转向Claude](https://mp.weixin.qq.com/s?__biz=MzI4NjEyMDk0MA==&mid=2649852423&idx=1&sn=2e9d7447f47a7329d85829e6e1157702)
-- 电子物证
-  - [【nfts文件系统数据恢复】](https://mp.weixin.qq.com/s?__biz=MzAwNDcwMDgzMA==&mid=2651049323&idx=2&sn=59bf7cc9e82297ba0e39771495ce6a5a)
-  - [【揭秘鸿蒙HAP包】](https://mp.weixin.qq.com/s?__biz=MzAwNDcwMDgzMA==&mid=2651049323&idx=1&sn=d2db444f4beeb3cbdc5527186b0964c6)
-- 看雪学苑
-  - [第六章更新～利用AI人工智能辅助逆向分析](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625748&idx=3&sn=933ab8b2b06dbb42c5c0a8635d2da076)
-  - [HaloPSA 无登录利用链公开，厂商紧急下线全部托管平台](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625748&idx=2&sn=7c4239440db8fc9d045b5dfdfe341c87)
-  - [第一次真实病毒分析实践：某 Gh0st RAT 样本三层加载链静动态分析记录](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625748&idx=1&sn=33e9d02ad0cfca5c67be0b3ea66c7177)
-- 默安科技
-  - [关于近期银企直联支付风险的分析及默安科技安全防护建议](https://mp.weixin.qq.com/s?__biz=MzIzODQxMjM2NQ==&mid=2247502437&idx=1&sn=c3384ca6e1e4af32e4d64c7fd964eebf)
+  - [给集群抓包加把锁：Kubeshark v53.7.0 加固](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486669&idx=1&sn=b4b1c4933dd0892265a6c07ded6230b5)
+  - [给集群抓包加把锁：Kubeshark v53.7.0 加固解析](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486663&idx=1&sn=645fb5f9dbfce95366975c6326c6da29)
+- 58安全应急响应中心
+  - [58SRC 关于漏洞提交队列调整的公告](https://mp.weixin.qq.com/s?__biz=MzU4NTMzNjU4Mw==&mid=2247490246&idx=1&sn=8041eb2e29c1951a6a5b7e952cc7ced0)
 - Security Weekly Podcast Network (Audio)
-  - [End-of-Year Wrapup: 2026 was the longest year in the history of cybersecurity - ESW #491](http://sites.libsyn.com/18678/end-of-year-wrapup-2026-was-the-longest-year-in-the-history-of-cybersecurity-esw-491)
-- 网安杂谈
-  - [专刊预热！这些深耕电子数据取证生态建设的伙伴，值得你的关注与支持！](https://mp.weixin.qq.com/s?__biz=MzAwMTMzMDUwNg==&mid=2650890597&idx=1&sn=4513c6985c910d2fff71160cc7bd57e0)
-- 信息安全国家工程研究中心
-  - [超50家支付机构相关账户疑遭AI攻击，有企业损失数百万元](https://mp.weixin.qq.com/s?__biz=MzU5OTQ0NzY3Ng==&mid=2247505871&idx=1&sn=38b4c962f4578c102f12c9a8f9600349)
-- 安全牛
-  - [漏洞利用 24 小时，修复要 43 天？](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143719&idx=2&sn=8c55add032988d267a3b9a4792c89395)
-  - [超50家支付机构银企直连结算账户遭AI攻击，个别企业被盗划数百万元｜牛览](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143719&idx=1&sn=3faa01300e6011f00e8cc48dab46f347)
+  - [The attack of the 50 Ft. Agentic AI, Brent Midwood, Ozymandias, and the end of 2026. - Brent Midwood - SWN #646](http://sites.libsyn.com/18678/the-attack-of-the-50-ft-agentic-ai-brent-midwood-ozymandias-and-the-end-of-2026-brent-midwood-swn-646)
+  - [Interviews from the OWASP AppSec Global USA Conference 2026 - Scott Clinton, Anusha Vajha, Moshe Siman Tov Bustan, Petra Vukmirovic - ASW #415](http://sites.libsyn.com/18678/interviews-from-the-owasp-appsec-global-usa-conference-2026-scott-clinton-anusha-vajha-moshe-siman-tov-bustan-petra-vukmirovic-asw-415)
+- 红日安全
+  - [OpenAI融不到钱了：估值缩水1500亿美元，剩90亿美元没人接](https://mp.weixin.qq.com/s?__biz=MzI4NjEyMDk0MA==&mid=2649852342&idx=1&sn=6388ff809d22c42d9400dfdbd55d9ab7)
+- 微步在线研究响应中心
+  - [已复现！Apache ActiveMQ Classic 远程代码执行漏洞](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509228&idx=2&sn=a6a4891fb054f7a3cbcd624e097a4534)
+  - [已复现！金蝶EAS银企平台认证绕过漏洞](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509228&idx=1&sn=4844caff9b96ee671e189d1bc2b9d5c1)
+- 虎符智库
+  - [AI攻击倒逼安全投入，网安产业打开增长新空间](https://mp.weixin.qq.com/s?__biz=MzIwNjYwMTMyNQ==&mid=2247493925&idx=1&sn=ef07f431e88983cec4fa24b55bfcdf4c)
+- 君哥的体历
+  - [云舒：为什么国内大模型厂商直接做网安产品注定失败？](https://mp.weixin.qq.com/s?__biz=MzI2MjQ1NTA4MA==&mid=2247492735&idx=1&sn=2846aeabfdd66ce53d195df484b0a77d)
 - 黑鸟
-  - [0.5MB 的远程桌面工具，打开浏览器就能连](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193237&idx=2&sn=90bfc5b68a5512d70d2ddcceaf7bc8ef)
-  - [信号越拥挤，计算反而越快：OAC 是什么](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193237&idx=1&sn=ac10ac37cfed149cda05d9389475932c)
-- 微步在线
-  - [保护资金 | 微步推出“银企直联”专项应急体检](https://mp.weixin.qq.com/s?__biz=MzI5NjA0NjI5MQ==&mid=2650189057&idx=1&sn=13745c62cf5c33f93d82de889636aee4)
-- 奇安信威胁情报中心
-  - [奇安信上线“AI 攻击风险雷达”，以AI攻击情报应对智能体自动化攻击时代](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521966&idx=1&sn=79678e155084432451375ae0011ac70c)
-- 中国信息安全
-  - [评论 | 斩断未成年人信息倒卖链](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269587&idx=5&sn=4ba299ee026c3b0927587e9949d74840)
-  - [观点 | 确保人工智能风险全流程可控](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269587&idx=4&sn=0e3e62a8c6285b3551226b6e2a4bb1e4)
-  - [关注 | 关于针对人工智能开发环境的复合型木马病毒攻击活动的预警报告](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269587&idx=3&sn=899b17e7234e8f0a85a72a57fdb46102)
-  - [郑南宁院士：探寻通用人工智能的能力边界](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269587&idx=2&sn=2e33b84f8e26ae9804108be091903585)
-  - [论坛·原创 | 数字人民币跨境支付基础设施的技术链路、安全风险与自主可控路径研究](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269587&idx=1&sn=297b81bd99f65617ea929bfd102134fd)
-  - [行业 | 360首次起底“打金”攻击，发布金融行业专项AI安全防护方案](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269577&idx=3&sn=8adf5910156b1c05f79eaba0b246e7d1)
-  - [多所高校发布紧急通知：谨防勒索病毒与AI攻击叠加](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269577&idx=2&sn=3fcaeb994c34672bd0d01814102fd40b)
-  - [关注 | 保障人工智能以人为本、向上向善，人工智能法草案提请审议](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269577&idx=1&sn=1e409dd6165db55fb3c6e4179e913530)
-- 极客公园
-  - [自变量，要给造机器人的同行卖「大脑」了](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119988&idx=1&sn=f9cb27d4b73cd64e8a1a5fc466796fa0)
-  - [Opus 5.6 和 GPT-6.3 发布后，为什么剪辑师也有了危机感？](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119966&idx=1&sn=f80297f6e463480e76b9b0e32faafb08)
-  - [抖音将治理「同质化 AI 短剧」；华为高管称下一目标是手机出货 2 亿；智元预热「具身偶像」机器人 NORA](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119973&idx=1&sn=ea8de20ec15056d034125f9fafccae08)
-- 情报分析师
-  - [摩萨德前局长终于开口了！以色列那些改变中东局势的秘密行动，究竟是怎么决策的？](https://mp.weixin.qq.com/s?__biz=MzA3Mjc1MTkwOA==&mid=2650570651&idx=1&sn=60eab6400376ae8e64bf32629bc379c1)
-- 威胁猎人Threat Hunter
-  - [告别“只盯明文泄密”：威胁猎人数据泄露风险监测平台全面升级为 AI-DESM](https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247506379&idx=1&sn=40210831071e693554ce95585048060d)
-- 吴鲁加
-  - [知识星球创作者工作台](https://mp.weixin.qq.com/s?__biz=Mzg5NDY4ODM1MA==&mid=2247486402&idx=1&sn=8cff31697607f4f745bd67f2dcd035a0)
-- 慢雾科技
-  - [交易所被制裁后，与其发生过交易的用户会面临什么?](https://mp.weixin.qq.com/s?__biz=MzU4ODQ3NTM2OA==&mid=2247506773&idx=1&sn=e48d6fb27293c0c1fd4e277d31c5a175)
-- 深信服千里目安全技术中心
-  - [【漏洞通告】Vim 命令执行漏洞(CVE-2026-160591)](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526782&idx=1&sn=03d4b035b111f56ac6695e1de389f80c)
-- 天融信阿尔法实验室
-  - [【风险提示-已复现】天融信关于Vim modeline远程命令执行漏洞(CVE-2026-160591)的风险提示](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497238&idx=1&sn=8173ddcd31e6a96b7b50cf6eb2d22d9a)
+  - [朝鲜IT工人电脑上装着什么?](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193261&idx=1&sn=6b56e3d4c084d577ad7d2fa678fb47aa)
 - 数世咨询
-  - [银企直联遭攻击，拔掉的网线什么时候能插回](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544975&idx=1&sn=42a80d4dede899bf30b7c2e1cc9721a0)
+  - [2026年终盘点：全球网络安全垂域大模型汇总](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544999&idx=1&sn=49c0f17d39bea452fc041229d2767b13)
+  - [新品发布｜海云安发布智乘渗透测试智能体（HiCode PenTest），让 AI 像红队专家一样做自主渗透](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544999&idx=2&sn=269286f37d0d94dfe9763417c30a14b4)
+- 安全研究GoSSIP
+  - [G.O.S.S.I.P 阅读推荐 2026-12-29 “零知识加密”口令管理器的安全问题](https://mp.weixin.qq.com/s?__biz=Mzg5ODUxMzg0Ng==&mid=2247502740&idx=1&sn=c519894ca815c9b72aac39c412324655)
+- 看雪学苑
+  - [检测大全：Android 检测对抗源码级实战（配套3大自研工具）](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625769&idx=3&sn=898141858d285008b0e48be7e57f57b3)
+  - [安装量超1.01亿次的PHP库曝高危漏洞，空密钥校验缺陷允许伪造签名 XML](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625769&idx=2&sn=bc4f87c38d24007a1b45651a0a90594b)
+  - [V8架构-TurboFan](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625769&idx=1&sn=0f6a2e6b2e3279b0bee6c09c1e8123fe)
+- 中国信息安全
+  - [警惕 | 银企直联遭AI攻击，请企事业单位立即排查安全风险](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269626&idx=5&sn=ffa386de23606b1964d1c813c0e7f707)
+  - [天融信李雪莹：四域联防、统一控制，全域构建智能体安全防护体系](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269626&idx=4&sn=35681ef3d78033d5775e2265b81c630e)
+  - [周鸿祎解密银企直联攻击，360推出新一代AI全自动防御体系](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269626&idx=3&sn=443dce7c7875e0bb40cd13a99f0abb07)
+  - [星火英语、职堆堆、经管之家……这41款APP及SDK存在违法违规收集个人信息等行为](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269626&idx=2&sn=51f916050366153c1e041a4bc645fff4)
+  - [陈左宁院士：人工智能给网络空间安全带来整体性变革](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269626&idx=1&sn=d8326c765629ec9fcab49d5245ce5ae0)
+- 微步在线
+  - [半夜曝出RCE，一睁眼AI快帮我搞完了](https://mp.weixin.qq.com/s?__biz=MzI5NjA0NjI5MQ==&mid=2650189058&idx=1&sn=62bc7aeff7ca2d60a8ac091c3c8ac2d7)
+- 绿盟科技研究通讯
+  - [当AI拥有身体：具身智能安全如何破局？](https://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500578&idx=1&sn=eee5dcc89c5501ec9f475d9cf607d0ed)
+- 威努特安全网络
+  - [多所高校紧急通知！勒索病毒叠加AI攻击，校园安全拉响警报](https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145756&idx=1&sn=651ee1db654cd2bd406fd2a706f3dcef)
+- 信息安全国家工程研究中心
+  - [人工智能法草案提请全国人大常委会会议初次审议](https://mp.weixin.qq.com/s?__biz=MzU5OTQ0NzY3Ng==&mid=2247505894&idx=1&sn=f9ba9b83df51ef9852014bed70639ebf)
+- 默安科技
+  - [AI网络攻击正在颠覆传统安全防御体系](https://mp.weixin.qq.com/s?__biz=MzIzODQxMjM2NQ==&mid=2247502441&idx=1&sn=5e21eb4833763ab5ff73a9986eb38129)
+- 补天平台
+  - [新年礼盒开箱 | 补天 2027 新年礼盒派送进行时~](https://mp.weixin.qq.com/s?__biz=MzI2NzY5MDI3NQ==&mid=2247511380&idx=1&sn=87b2f1c8223845a6bbaef6fb7a969be9)
+- 网络空间安全科学学报
+  - [《网络空间安全科学学报》关于规范使用生成式人工智能的声明](https://mp.weixin.qq.com/s?__biz=MzI0NjU2NDMwNQ==&mid=2247511310&idx=2&sn=b2ae5d4e1c0bce4a7ebef5a4eb6d3d57)
+- 青藤云安全
+  - [青藤网安人在行动，为社会各界免费排查银企直联安全风险](https://mp.weixin.qq.com/s?__biz=MzAwNDE4Mzc1NA==&mid=2650852564&idx=1&sn=9ffa1269854fcde07b457619731a34ef)
+  - [10个漏洞、4次打穿、1条攻击链：银企直联事件完整复现【附检测防护方案】](https://mp.weixin.qq.com/s?__biz=MzAwNDE4Mzc1NA==&mid=2650852554&idx=1&sn=3251f77dffe75b2342e4f86bbc232a05)
+- 极客公园
+  - [法律 AI：面壁智法为自己挑选的一场极限考试](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653120040&idx=1&sn=bd5f3e176e28a2c68e2cb5368cc7983a)
+  - [企业级 Agent 为什么正在批量死亡？](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653120027&idx=1&sn=f7f2ecacd75a6119003bd13895ccfba4)
+  - [DeepSeek 研究员：现在不能「大睡」；《王者荣耀》适配折叠屏 iPhone；Kimi K3.2 Flash 模型 API 已上线，百万输入 2 元 | 极客早知道](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653120021&idx=1&sn=6c25f6c38ed26cdb06d382519d0be992)
+- 安全牛
+  - [告警多、人手紧、工具用不透：2027 年 SOC 提质增效的五条路径](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143733&idx=2&sn=4ad1905b0b394a048ee615b201925c8c)
+  - [我国境内发现针对AI开发环境的复合型木马，挖矿并窃取编程助手与浏览器凭据；人工智能法草案提请初次审议｜牛览](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143733&idx=1&sn=d0feafd851ff924bbb01ae3855e4f8ca)
+- 奇安信威胁情报中心
+  - [“银狐”木马钻进任务管理器冒充“Defender”？奇安信情报沙箱把它的底细全扒了](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521967&idx=1&sn=13123e164e8e5e6ad0536b6e788564d0)
+- M01N Team
+  - [Claude Desktop 的隐藏“体检”：Umber Finch 的 136 个字段与终端数据风险](https://mp.weixin.qq.com/s?__biz=MzkyMTI0NjA3OA==&mid=2247495959&idx=1&sn=b602b2fdbae4ebcb3dd6ad25a830de02)
+- 情报分析师
+  - [特朗普公开了一组古巴军事设施照片，这些照片究竟能证明什么？](https://mp.weixin.qq.com/s?__biz=MzA3Mjc1MTkwOA==&mid=2650570725&idx=1&sn=3bfdc83da15086daebe8fdfed9f45053)
+- 字节跳动技术团队
+  - [ArkCLI 一站式 GenMedia：“把梦开出去”](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525950&idx=2&sn=2925f40f267faa16e9946a206b96452e)
+  - [从本地存储到弹性存储：火山引擎消息队列 Kafka 版的存储演进](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525950&idx=1&sn=05b1501fd568da0c7e8f0dfa20e8fd05)
+- 深信服千里目安全技术中心
+  - [【漏洞通告】ScriptRunner for Jira 远程代码执行漏洞(SF_2026_47263)](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526790&idx=1&sn=b921e854be22b0d344f15f4dc254a076)
+- 字节跳动安全中心
+  - [0积分兑换｜ByteSRC「富得牛油」新年礼盒上线](https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496484&idx=1&sn=4f226edb45576f91b967fb60aa256e33)
 - 奇安信 CERT
-  - [【已复现】Vim modeline 命令注入：打开一个文件，就能执行命令](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508709&idx=1&sn=52d521292f5ea62064f786edb145cca0)
+  - [【已复现】Linux Kernel qdisc 本地权限提升漏洞](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508775&idx=1&sn=8ddb3fa30f2c21303c56dad21e3a9344)
+- 网安杂谈
+  - [【2027合作伙伴】让「数据」开口说话 | 聚合数智融合电子取证产品体系](https://mp.weixin.qq.com/s?__biz=MzAwMTMzMDUwNg==&mid=2650890598&idx=4&sn=42c7530f755c6e7a287603af5aa6fb3b)
+  - [【2027合作伙伴】取证专家——苏州龙信信息科技有限公司](https://mp.weixin.qq.com/s?__biz=MzAwMTMzMDUwNg==&mid=2650890598&idx=3&sn=1df2be9a8ad8c8a7e47bd4a2b67183ef)
+  - [【2027合作伙伴】弘连网络：技术赋能取证，匠心沉淀行业](https://mp.weixin.qq.com/s?__biz=MzAwMTMzMDUwNg==&mid=2650890598&idx=2&sn=ac992066caea542a9819051ed5c36b21)
+  - [【网络犯罪调查与电子数据取证专刊】第九辑合作伙伴巡礼（一）](https://mp.weixin.qq.com/s?__biz=MzAwMTMzMDUwNg==&mid=2650890598&idx=1&sn=2a0a8cdb7e8311d68e5323ef3e723a09)
+- 绿盟科技CERT
+  - [【漏洞通告】Vim任意命令执行漏洞（CVE-2026-160591）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494588&idx=2&sn=4284de74e2e7bfacc684e8bca8aed807)
+  - [【漏洞通告】Linux内核Qdisc权限提升漏洞](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494588&idx=1&sn=3952a709178a5983eaa738d53f3744d9)
 - 安全行者老霍
-  - [智能体、信任与韧性的未来一年｜网络安全2027展望](https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247487193&idx=1&sn=43d00985f1cdcfc76d64fea47cc9d6ac)
+  - [在不更换现有安全技术栈的情况下防御智能体攻击](https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247487199&idx=1&sn=e83c869845ee0d1b4dd3331ac7867987)
+- 复旦白泽战队
+  - [可以把手机放心交给智能体吗｜阿里联合复旦发布移动端智能体安全基准 MobileWorld-Safety，顶尖模型通过率仅69%](https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500718&idx=1&sn=bec84e76c489bef4fe0d7500d645bbab)
+- Beacon Tower Lab
+  - [DayDayMap MCP Server 上线了](https://mp.weixin.qq.com/s?__biz=MzkyNzcxNTczNA==&mid=2247488538&idx=1&sn=729ecb7c943d5eb958a8d707b842f6b5)
+- 天融信阿尔法实验室
+  - [【风险提示-已复现】天融信关于Linux Kernel Qdisc本地权限提升漏洞的风险提示](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497241&idx=1&sn=29596cff4fa830dcfe0287a6f3b12827)
 - 360数字安全
-  - [筑牢数智湾区安全屏障，360当选广东省数字安全协会副会长单位](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587474&idx=2&sn=21ab5f3da0437b8b3362e6831a36d285)
-  - [超50家机构遭AI打金突袭、百万资金遭盗划！360推出银企直联专项安全服务方案](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587474&idx=1&sn=b78b1594d49c96a1af3c43ab3e4c96c0)
-- 滴滴安全应急响应中心
-  - [DSRC活动调整通知](https://mp.weixin.qq.com/s?__biz=MzA3Mzk1MDk1NA==&mid=2651909663&idx=1&sn=bd96905a8eafef5f3ea92a8de3560168)
-- Yak Project
-  - [中国厂商拿下全球第一！AI安全防御能力实现指数级跃升！](https://mp.weixin.qq.com/s?__biz=Mzk0MTM4NzIxMQ==&mid=2247530891&idx=1&sn=d506e56baad1cf2e864772ebea103fe7)
-- 纽创信安
-  - [纽创信安创始人樊俊锋：AI推动后量子密码迁移加速，半导体产业如何应对?](https://mp.weixin.qq.com/s?__biz=MzAwNTczMjAzMg==&mid=2650242511&idx=1&sn=dadd6c929f7bc2d30ad593de50055f64)
+  - [技术创新+人才筑基！360斩获ISC.AI 2026创新百强10余大奖](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587496&idx=2&sn=a44b25215960d867f3319cee1706ceab)
+  - [周鸿祎：网络攻防进入智能体时代，360推出AI全自动防御体系](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587496&idx=1&sn=3af19d7c2c90b855711aa46d07f08e31)
+- 国家互联网应急中心CNCERT
+  - [CNVD漏洞周报2026年第51期](https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502771&idx=1&sn=6e3b30734f958a2b20f404cd40cbbf19)
 - 安全419
-  - [第二十届全国大学生信息安全竞赛（创新实践能力赛）暨第四届“长城杯”网数智安全大赛（防护赛）初赛成功举办](https://mp.weixin.qq.com/s?__biz=MzUyMDQ4OTkyMg==&mid=2247556882&idx=2&sn=e255d1913173d0b3e7cf74a38d2ae0bb)
-  - [行业观察｜当AI推理能力远超人类 企业数据安全的防线为何整体失效](https://mp.weixin.qq.com/s?__biz=MzUyMDQ4OTkyMg==&mid=2247556882&idx=1&sn=f39d7a3d603b6a42664ccff744a5784a)
+  - [AI智能体时代，数据安全2027十大预测](https://mp.weixin.qq.com/s?__biz=MzUyMDQ4OTkyMg==&mid=2247556892&idx=2&sn=5df79517d6d1a7cfd512052b7cb638cb)
+  - [2026年12起AI发现的关键漏洞被实战利用的案例](https://mp.weixin.qq.com/s?__biz=MzUyMDQ4OTkyMg==&mid=2247556892&idx=1&sn=ce2a4efb2d58aafe7f19d2aabdd9b23e)
+- DARKNAVY
+  - [反制 AI 黑客之后，我们撞见了草台班子里的百万富翁](https://mp.weixin.qq.com/s?__biz=MzkyMjM5MTk3NQ==&mid=2247505598&idx=1&sn=982d1c59700e8eff63bd22363f63c83b)
 - OnionSec
-  - [一句“生长在”，和一门按千字算的生意](https://mp.weixin.qq.com/s?__biz=MzUyMTUwMzI3Ng==&mid=2247486666&idx=1&sn=2822e17b7ea80a26209ec6f7571fd8f1)
-- CNVD漏洞平台
-  - [上周关注度较高的产品安全漏洞(20261221-20261227)](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497622&idx=2&sn=e2e9f37a09241ffbf49c3b8962d33600)
-  - [CNVD漏洞周报2026年第51期](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497622&idx=1&sn=dfc1ae782da661f30f3d9997c7157878)
+  - [追寻花掉的时间](https://mp.weixin.qq.com/s?__biz=MzUyMTUwMzI3Ng==&mid=2247486670&idx=1&sn=c6debfd3115ef518880c261598049b1f)
+- 熵减矩阵
+  - [TurnipMetal：高通 GPU 原生运行 Metal 的一种新方式](https://mp.weixin.qq.com/s?__biz=Mzg2MTc1NDAxMA==&mid=2247485608&idx=1&sn=e17cc90966cf4954f76b892fa440e248)
